@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mizoz.github.io/run-of-show/sitemap.xml

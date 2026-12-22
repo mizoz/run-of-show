@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run of Show Template: Free Event Cue Sheet Builder</title>
+<meta name="description" content="Free run of show template and cue sheet builder. Auto-timed segments, AV cues, live countdown for the stage manager, print and CSV. No sign-up.">
+<link rel="canonical" href="https://mizoz.github.io/run-of-show/">
+<meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Run of Show Template: Free Event Cue Sheet Builder">
+<meta property="og:description" content="Build a minute-by-minute event run of show with AV cues, a live countdown mode and a printable cue sheet. Free, no sign-up, runs in your browser.">
+<meta property="og:url" content="https://mizoz.github.io/run-of-show/">
+<meta property="og:image" content="https://mizoz.github.io/run-of-show/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Run of show builder: build a minute-by-minute event run of show and print it">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Run of Show Template: Free Event Cue Sheet Builder">
+<meta name="twitter:description" content="Build a minute-by-minute event run of show with AV cues, a live countdown mode and a printable cue sheet.">
+<meta name="twitter:image" content="https://mizoz.github.io/run-of-show/og.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Run of Show Builder",
+      "url": "https://mizoz.github.io/run-of-show/",
+      "description": "Free run of show template and cue sheet builder for event, AV and comms teams. Start times calculate from durations, with fixed time anchors, buffers, AV cues, overrun warnings, a live countdown mode, per-role views, print, CSV and JSON export and share links.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      "datePublished": "2026-10-21"
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to write an event run of show",
+      "totalTime": "PT30M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Fill in the event header",
+          "text": "Add the event name, date, venue, crew call time, doors, show start, hard out and key contacts with phone numbers."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Start from a template",
+          "text": "Pick a template such as conference keynote day, gala dinner or product launch, or start blank."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "List every segment in order",
+          "text": "Add one row per thing that happens, including walk-in, voice of God, changeovers and breaks. Give each a duration; start times calculate automatically."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pin fixed times and add buffers",
+          "text": "Set a fixed start on anything that cannot move, like lunch or a livestream slot, and add buffers for changeovers so slippage does not cascade."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Add cues and owners",
+          "text": "Fill in mic, slides, video, lighting and audio cues, plus the one person who owns each row."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Check against the hard out, then share",
+          "text": "Fix any overrun warning, then print the cue sheet, export a role view, copy a share link or open live mode on the stage manager's tablet."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a run of show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A run of show is the minute-by-minute script the crew runs an event from. Each row is one segment with its start time, duration, who is on stage, where, the AV cues that fire and the person responsible. It is also called a show flow, cue sheet or run sheet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a run of show and an agenda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The agenda is what attendees see: sessions, times and rooms. The run of show is how the team delivers it: every walk-on, mic handoff, video roll, lighting change and changeover. One agenda line like a 45 minute keynote is often five to ten run of show rows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should a run of show include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At minimum: start time, duration, segment, who is on stage, location, AV cues (mic, slides, video, lighting, audio), notes and an owner. Up top: event name, date, venue, crew call, doors, show start, hard out and contacts with phone numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much buffer should I build into a run of show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no official number. A common rule of thumb is a 2 to 5 minute changeover between speakers who need a mic or set change, and roughly 5 to 10 percent of the day held back as buffer before anything with a fixed time, like lunch, a livestream slot or a venue curfew."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I send the run of show to the crew?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share a first draft as soon as segments and speakers are confirmed, usually a few weeks out, then lock a final version a day or two before the event. Put the version time on every copy so nobody works from an old one. This builder prints the time on every sheet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a stage manager use this on a tablet during the show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Live mode shows the current and next segment with a big countdown. In manual mode you press GO on each cue and it tracks how far over or ahead you are. In clock mode it follows the planned times. It keeps the screen awake where the browser allows it and works offline once loaded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I open my run of show in Excel or Google Sheets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Export CSV and open it in Excel, Numbers or Google Sheets. You can also import a CSV back, as long as it has a Segment column. JSON export keeps everything, including the event header."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my run of show private?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Everything runs in your browser and is saved only in this browser's local storage. Nothing is uploaded. A share link holds the whole run of show inside the link itself, so only people you send it to can open it."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#builder">Skip to the builder</a>
+<header class="top wrap">
+  <h1>Run of show template and cue sheet builder</h1>
+  <p class="lede">Build a minute-by-minute event run of show. Start times work themselves out from durations, fixed times stay put, and you get a warning the moment you run past your hard out. Print it, send each crew their own view, or run the show from a tablet.</p>
+  <p class="privacy"><strong>Private by default.</strong> Everything stays in your browser. No sign-up, nothing uploaded.</p>
+</header>
+
+<main id="builder" class="wrap">
+  <section class="panel" aria-labelledby="h-event">
+    <div class="panel-head">
+      <h2 id="h-event">Event details</h2>
+      <div class="tpl">
+        <label for="template">Template</label>
+        <select id="template">
+          <option value="">Choose a template…</option>
+          <option value="blank">Blank</option>
+        </select>
+        <button type="button" id="loadTemplate" class="btn">Load</button>
+      </div>
+    </div>
+    <form id="event" class="ev-grid" onsubmit="return false">
+      <div class="f ev-name"><label for="ev-name">Event name</label><input id="ev-name" data-ev="name" autocomplete="off"></div>
+      <div class="f"><label for="ev-date">Date</label><input id="ev-date" type="date" data-ev="date"></div>
+      <div class="f ev-venue"><label for="ev-venue">Venue</label><input id="ev-venue" data-ev="venue" autocomplete="off"></div>
+      <div class="f"><label for="ev-call">Crew call</label><input id="ev-call" type="time" data-ev="call"></div>
+      <div class="f"><label for="ev-doors">Doors</label><input id="ev-doors" type="time" data-ev="doors"></div>
+      <div class="f"><label for="ev-start">Show start</label><input id="ev-start" type="time" data-ev="start" required></div>
+      <div class="f"><label for="ev-end">Hard out</label><input id="ev-end" type="time" data-ev="end"></div>
+      <div class="f ev-contacts"><label for="ev-contacts">Contacts <span class="hint">(one per line: name, role, phone)</span></label><textarea id="ev-contacts" data-ev="contacts" rows="3"></textarea></div>
+    </form>
+  </section>
+
+  <div class="toolbar" role="toolbar" aria-label="Run of show actions">
+    <button type="button" id="goLive" class="btn primary">Live mode</button>
+    <button type="button" id="print" class="btn">Print</button>
+    <button type="button" id="share" class="btn">Copy share link</button>
+    <button type="button" id="copyText" class="btn">Copy as text</button>
+    <button type="button" id="csv" class="btn">CSV</button>
+    <button type="button" id="json" class="btn">JSON</button>
+    <button type="button" id="import" class="btn">Import</button>
+    <input type="file" id="file" accept=".csv,.json,text/csv,application/json" hidden>
+    <button type="button" id="undo" class="btn" disabled>Undo</button>
+    <button type="button" id="clear" class="btn ghost">New</button>
+  </div>
+
+  <section class="panel" aria-labelledby="h-rows">
+    <div class="panel-head">
+      <h2 id="h-rows">Show flow</h2>
+      <div class="opts">
+        <label class="chk"><input type="checkbox" id="h12"> 12-hour times</label>
+        <label class="chk"><input type="checkbox" id="compact"> Hide cues and notes</label>
+        <span id="saved" class="saved" aria-live="polite"></span>
+      </div>
+    </div>
+    <div id="status" class="status" aria-live="polite"></div>
+    <p id="durhelp" class="hint small">Durations are minutes. Type <code>5</code>, <code>2:30</code> for 2 min 30 s, or <code>1.5h</code>. Leave “Fixed start” empty unless the segment must start at a set time.</p>
+    <div class="cols" aria-hidden="true">
+      <span></span><span>#</span><span>Time</span><span>Segment</span><span>Min</span><span>Fixed start</span><span>On stage</span><span>Location</span><span>Owner</span><span></span>
+    </div>
+    <div class="list-wrap">
+      <ol id="rows" class="rows"></ol>
+      <div id="dropline" class="dropline" hidden></div>
+    </div>
+    <p id="empty" class="empty" hidden>No segments yet. Add one below or load a template.</p>
+    <div class="add">
+      <button type="button" id="addSeg" class="btn">+ Add segment</button>
+      <button type="button" id="addBuf" class="btn ghost">+ Add buffer</button>
+    </div>
+  </section>
+
+  <section class="panel sheet-panel" aria-labelledby="h-sheet">
+    <div class="panel-head">
+      <h2 id="h-sheet">Cue sheet</h2>
+      <div class="opts">
+        <label for="view">View</label>
+        <select id="view">
+          <option value="full">Full cue sheet</option>
+          <option value="av">AV crew</option>
+          <option value="presenter">Presenters</option>
+          <option value="simple">Simple run sheet</option>
+        </select>
+        <span id="whoWrap" hidden><label for="whoFilter">Only</label> <select id="whoFilter"></select></span>
+        <button type="button" id="print2" class="btn">Print this view</button>
+      </div>
+    </div>
+    <p class="hint small screen-only">This is what prints. It prints landscape, with the header and contacts on top and the column headings repeated on every page.</p>
+    <div id="sheet" class="sheet"></div>
+  </section>
+</main>
+
+<article class="wrap content">
+  <h2>What is a run of show?</h2>
+  <p>A run of show is the minute-by-minute script your crew runs an event from. Every row is one thing that happens: the walk-in music, the voice of God announcement, the MC walking on, the opening video, the keynote, the changeover. Each row says when it starts, how long it runs, who is on stage, where, which cues fire and who owns it. You will also hear it called a show flow, a cue sheet or a run sheet.</p>
+  <p>The point is that everyone, from the show caller to the lighting op to the catering captain, works from the same page. When the keynote runs 6 minutes long, the run of show tells you exactly what moves.</p>
+
+  <h2>How to write a run of show</h2>
+  <ol class="steps">
+    <li><strong>Fill in the header.</strong> Event name, date, venue, crew call, doors, show start, hard out and contacts with phone numbers. The hard out is the time you absolutely must be done by: venue curfew, stream slot, union overtime.</li>
+    <li><strong>Start from a template</strong> close to your event, or start blank.</li>
+    <li><strong>List every segment in order,</strong> including the boring ones. Walk-in, announcements, changeovers and breaks all take time. Give each a duration and the start times calculate themselves.</li>
+    <li><strong>Pin anything that cannot move</strong> with a fixed start: lunch, a livestream slot, a guest who is only there from 2:00. You will see the gap or overlap right away.</li>
+    <li><strong>Add buffers</strong> before fixed times and after anything that tends to run long, like Q&amp;A.</li>
+    <li><strong>Fill in cues and owners.</strong> Which mic, which slide deck, which video file, which lighting look, which track. One owner per row, not “everyone”.</li>
+    <li><strong>Check the status bar</strong> against your hard out, then print, send each crew their view, or open live mode for the stage manager.</li>
+  </ol>
+
+  <h2>Run of show vs agenda</h2>
+  <p>The agenda is for attendees. The run of show is for the people making it happen.</p>
+  <div class="table-wrap">
+    <table class="ref">
+      <thead><tr><th scope="col"></th><th scope="col">Agenda</th><th scope="col">Run of show</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who reads it</th><td>Attendees, speakers, sponsors</td><td>Crew, AV, stage manager, MC, catering, venue</td></tr>
+        <tr><th scope="row">Detail</th><td>Sessions, times, rooms</td><td>Every cue, handoff and changeover</td></tr>
+        <tr><th scope="row">Timing</th><td>Rounded, often to 15 minutes</td><td>To the minute, sometimes the second for streams</td></tr>
+        <tr><th scope="row">A 45 min keynote is</th><td>One line</td><td>Often 5 to 10 rows: VOG, walk-on, video, talk, Q&amp;A, walk-off</td></tr>
+        <tr><th scope="row">Changes</th><td>Rarely after it is published</td><td>Constantly, right up to and during the show</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Cue sheet template: the columns that matter</h2>
+  <div class="table-wrap">
+    <table class="ref">
+      <thead><tr><th scope="col">Column</th><th scope="col">What goes in it</th><th scope="col">Example</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Start / end</th><td>Clock time, worked out from durations</td><td>09:12–09:47</td></tr>
+        <tr><th scope="row">Duration</th><td>How long the row runs, so slippage shows line by line</td><td>35</td></tr>
+        <tr><th scope="row">Fixed start</th><td>Only for things that cannot move</td><td>12:00 lunch</td></tr>
+        <tr><th scope="row">Segment</th><td>What happens, written as an action</td><td>MC introduces keynote</td></tr>
+        <tr><th scope="row">On stage</th><td>Who is on stage or on mic</td><td>MC, Dr. Rivera</td></tr>
+        <tr><th scope="row">Location</th><td>Where it happens</td><td>Main stage, lectern</td></tr>
+        <tr><th scope="row">Mic</th><td>Which mic, and who hands it over</td><td>Lav 1, HH2 to aisle</td></tr>
+        <tr><th scope="row">Slides / video</th><td>The deck, slide range or file name</td><td>Deck KN1, VID-02</td></tr>
+        <tr><th scope="row">Lighting / audio</th><td>Look or preset, and the track or sting</td><td>LX 4 wash, walk-on sting</td></tr>
+        <tr><th scope="row">Notes</th><td>Fallbacks and what gets cut if it runs long</td><td>Cut Q&amp;A to 5 min if late</td></tr>
+        <tr><th scope="row">Owner</th><td>The one person who calls or runs it</td><td>Stage manager</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Show flow terms crews use</h2>
+  <div class="table-wrap">
+    <table class="ref">
+      <thead><tr><th scope="col">Term</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Call time</th><td>When a person or crew must be on site and ready to work</td></tr>
+        <tr><th scope="row">Doors</th><td>When the audience is let in</td></tr>
+        <tr><th scope="row">Hard out</th><td>The time you must be finished by, no exceptions</td></tr>
+        <tr><th scope="row">Walk-in / walk-out</th><td>Music and holding slides while the audience arrives or leaves</td></tr>
+        <tr><th scope="row">VOG</th><td>“Voice of God”: an offstage announcement over the PA</td></tr>
+        <tr><th scope="row">Standby / Go</th><td>How a show caller warns a cue is coming, then fires it</td></tr>
+        <tr><th scope="row">Changeover</th><td>Resetting the stage, mics or set between segments</td></tr>
+        <tr><th scope="row">Lower third</th><td>Name and title graphic on screen or stream</td></tr>
+        <tr><th scope="row">Stinger</th><td>A short video or audio hit used as a transition</td></tr>
+        <tr><th scope="row">IMAG</th><td>Image magnification: live camera on the big screens</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="hint">Buffer sizes and lead times in the FAQ below are common practice, not official standards. Adjust them to your venue and crew.</p>
+
+  <h2>Run of show FAQ</h2>
+  <div class="faq">
+    <details><summary>What is a run of show?</summary><p>A run of show is the minute-by-minute script the crew runs an event from. Each row is one segment with its start time, duration, who is on stage, where, the AV cues that fire and the person responsible. It is also called a show flow, cue sheet or run sheet.</p></details>
+    <details><summary>What is the difference between a run of show and an agenda?</summary><p>The agenda is what attendees see: sessions, times and rooms. The run of show is how the team delivers it: every walk-on, mic handoff, video roll, lighting change and changeover. One agenda line like a 45 minute keynote is often five to ten run of show rows.</p></details>
+    <details><summary>What should a run of show include?</summary><p>At minimum: start time, duration, segment, who is on stage, location, AV cues (mic, slides, video, lighting, audio), notes and an owner. Up top: event name, date, venue, crew call, doors, show start, hard out and contacts with phone numbers.</p></details>
+    <details><summary>How much buffer should I build into a run of show?</summary><p>There is no official number. A common rule of thumb is a 2 to 5 minute changeover between speakers who need a mic or set change, and roughly 5 to 10 percent of the day held back as buffer before anything with a fixed time, like lunch, a livestream slot or a venue curfew.</p></details>
+    <details><summary>When should I send the run of show to the crew?</summary><p>Share a first draft as soon as segments and speakers are confirmed, usually a few weeks out, then lock a final version a day or two before the event. Put the version time on every copy so nobody works from an old one. This builder prints the time on every sheet.</p></details>
+    <details><summary>Can a stage manager use this on a tablet during the show?</summary><p>Yes. Live mode shows the current and next segment with a big countdown. In manual mode you press GO on each cue and it tracks how far over or ahead you are. In clock mode it follows the planned times. It keeps the screen awake where the browser allows it and works offline once loaded.</p></details>
+    <details><summary>Can I open my run of show in Excel or Google Sheets?</summary><p>Yes. Export CSV and open it in Excel, Numbers or Google Sheets. You can also import a CSV back, as long as it has a Segment column. JSON export keeps everything, including the event header.</p></details>
+    <details><summary>Is my run of show private?</summary><p>Yes. Everything runs in your browser and is saved only in this browser's local storage. Nothing is uploaded. A share link holds the whole run of show inside the link itself, so only people you send it to can open it.</p></details>
+  </div>
+  <p class="updated">Last updated October 2026</p>
+</article>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Made in Calgary. Free, no tracking. <a href="https://github.com/mizoz/run-of-show">Source on GitHub</a>.</p>
+    <nav aria-label="More free tools">
+      <p class="more">More free tools:</p>
+      <ul>
+        <li><a href="https://mizoz.github.io/social-image-sizer/">Social image sizer</a></li>
+        <li><a href="https://mizoz.github.io/utm-builder/">UTM builder</a></li>
+        <li><a href="https://mizoz.github.io/post-preview/">Post preview</a></li>
+        <li><a href="https://mizoz.github.io/sponsorship-builder/">Sponsorship builder</a></li>
+        <li><a href="https://mizoz.github.io/stream-calc/">Stream bitrate calculator</a></li>
+        <li><a href="https://mizoz.github.io/alt-text-checker/">Alt text checker</a></li>
+        <li><a href="https://mizoz.github.io/email-signature/">Email signature generator</a></li>
+        <li><a href="https://mizoz.github.io/og-preview/">Link preview + OG tags</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<div id="live" class="live" hidden role="dialog" aria-modal="true" aria-labelledby="lvTitle">
+  <div class="lv-top">
+    <span id="lvEvent" class="lv-event"></span>
+    <span id="lvDrift" class="lv-drift"></span>
+    <span id="lvClock" class="lv-clock" aria-label="Current time"></span>
+  </div>
+  <div class="lv-now">
+    <p id="lvState" class="lv-state"></p>
+    <p id="lvTitle" class="lv-title"></p>
+    <p id="lvWho" class="lv-who"></p>
+    <p id="lvCount" class="lv-count" role="timer" aria-live="off"></p>
+    <div class="lv-track"><div id="lvBar" class="lv-bar"></div></div>
+    <p id="lvPlan" class="lv-plan"></p>
+    <div id="lvCues" class="lv-cues"></div>
+    <p id="lvNotes" class="lv-notes"></p>
+  </div>
+  <div id="lvNext" class="lv-next"></div>
+  <div class="lv-ctl">
+    <button type="button" id="lvPrev" class="lbtn">Back</button>
+    <button type="button" id="lvGo" class="lbtn go">GO</button>
+    <label class="lv-mode-l" for="lvMode">Mode</label>
+    <select id="lvMode">
+      <option value="manual">Manual (press GO)</option>
+      <option value="clock">Follow the clock</option>
+    </select>
+    <button type="button" id="lvReset" class="lbtn">Reset</button>
+    <button type="button" id="lvFull" class="lbtn">Fullscreen</button>
+    <button type="button" id="lvExit" class="lbtn">Exit</button>
+  </div>
+  <p class="lv-keys">Space or → next · ← back · Esc exit</p>
+</div>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="sr" class="sr" aria-live="polite"></div>
+<script src="templates.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

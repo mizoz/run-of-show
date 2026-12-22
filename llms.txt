@@ -1,0 +1,20 @@
+# Run of Show Builder
+
+> Free run of show template and cue sheet builder for event, AV and comms teams. Start times calculate from durations, fixed time anchors and buffers keep the plan honest, and it warns when the show runs past the hard out. Includes a live countdown mode for stage managers, per-role views (AV crew, presenters), landscape print, CSV and JSON export/import, plain text copy and share links. Runs entirely in the browser with no sign-up; nothing is uploaded.
+
+URL: https://mizoz.github.io/run-of-show/
+
+## Key facts
+
+- A run of show (also called a show flow, cue sheet or run sheet) is the minute-by-minute script the crew runs an event from.
+- An agenda is for attendees (sessions, times, rooms). A run of show is for the crew (every cue, handoff and changeover). One 45 minute keynote on an agenda is often 5 to 10 run of show rows.
+- Columns: start/end time, duration, fixed start, segment, on stage, location, mic, slides, video, lighting, audio, notes, owner.
+- Header: event name, date, venue, crew call, doors, show start, hard out, contacts.
+- Common practice (not an official standard): 2 to 5 minute changeovers between speakers, roughly 5 to 10 percent of the day held as buffer before fixed times.
+- Templates: conference keynote day, gala dinner, product launch, wedding reception, live stream show, sponsor activation.
+- Live mode: manual (press GO per cue, tracks over/under) or follow the clock.
+- Exports: print (landscape), CSV, JSON, plain text, share link with the data compressed into the URL hash.
+
+## Author
+
+Made in Calgary, Alberta. Free web tools for marketers, event and comms teams. https://mizoz.github.io/

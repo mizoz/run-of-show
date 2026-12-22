@@ -1,0 +1,9 @@
+{
+  "name": "Run of Show Builder",
+  "short_name": "Run of Show",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121316",
+  "theme_color": "#b23a12",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
